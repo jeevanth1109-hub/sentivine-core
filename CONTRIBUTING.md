@@ -18,4 +18,4 @@ python -m pytest -q
 - Avoid adding runtime dependencies without explaining why.
 - Do not include credentials, private user data, or unlicensed assets.
 
-By submitting a contribution, you agree that it may be distributed under this repository's MIT License.
+By submitting a contribution, you agree to license your contribution under this repository's MIT License.
